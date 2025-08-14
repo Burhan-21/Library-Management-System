@@ -1,6 +1,6 @@
 # Library Management System
 
-Welcome! This is a **console-based Library Management System** written in Java 17, developed as part of the Elevate Labs Java Developer Internship Task 3. The project helps practice OOP concepts, collections, input validation, and modern Java features like records and enhanced switch expressions.
+This console-based Library Management System, built with Java 17, is designed to practice OOP concepts, collections, input validation, and modern Java features such as records and enhanced switch expressions.
 
 ## Features
 
